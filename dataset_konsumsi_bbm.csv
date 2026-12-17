@@ -1,0 +1,601 @@
+jarak_tempuh,kapasitas_mesin,jenis_bbm,kecepatan_rata,beban_kendaraan,kondisi_jalan,konsumsi_bbm_liter
+134.2,1800,Pertalite,66.7,737.2,Dalam Kota / Normal,14.99
+333.0,1200,Pertalite,63.1,454.4,Macet / Tanjakan,38.45
+257.5,1500,Pertalite,22.3,176.9,Lancar / Tol,26.0
+211.5,1200,Pertamax,50.7,575.0,Lancar / Tol,16.95
+58.8,1800,Pertamax,54.2,647.0,Macet / Tanjakan,7.9
+58.8,2000,Solar / Dex,55.9,294.4,Macet / Tanjakan,6.42
+25.0,1800,Pertamax Turbo,72.2,694.3,Lancar / Tol,2.18
+303.8,2000,Pertalite,68.0,730.5,Lancar / Tol,31.27
+212.4,1000,Pertalite,74.7,264.9,Lancar / Tol,15.07
+249.3,1800,Pertamax,88.8,787.8,Lancar / Tol,26.5
+12.1,1000,Pertamax,93.2,164.1,Macet / Tanjakan,1.35
+339.6,1500,Pertalite,84.6,209.5,Dalam Kota / Normal,31.74
+292.2,1200,Pertamax,106.0,196.3,Lancar / Tol,25.4
+78.3,2000,Pertamax,21.6,721.6,Dalam Kota / Normal,11.62
+67.7,1200,Pertamax,37.6,544.2,Lancar / Tol,6.02
+68.3,1000,Pertamax,20.7,172.6,Lancar / Tol,5.86
+110.0,2000,Pertalite,78.3,385.8,Dalam Kota / Normal,11.87
+186.0,1200,Solar / Dex,100.8,515.3,Macet / Tanjakan,22.29
+154.0,1800,Pertamax Turbo,41.9,121.8,Macet / Tanjakan,18.12
+105.5,1300,Pertalite,103.4,713.0,Lancar / Tol,12.14
+216.1,1000,Solar / Dex,25.4,654.7,Macet / Tanjakan,27.21
+53.1,1200,Pertamax,104.1,433.9,Macet / Tanjakan,7.4
+105.8,1000,Solar / Dex,51.6,775.7,Macet / Tanjakan,11.2
+131.4,2400,Pertamax Turbo,29.1,369.1,Dalam Kota / Normal,17.06
+162.3,1000,Pertamax,63.7,788.2,Dalam Kota / Normal,14.96
+275.9,2000,Pertalite,43.1,554.3,Lancar / Tol,29.32
+73.9,2400,Pertalite,45.6,529.7,Lancar / Tol,8.53
+182.4,2500,Pertamax,47.7,182.8,Lancar / Tol,17.56
+209.4,2000,Pertamax,92.3,712.6,Lancar / Tol,23.03
+21.0,1300,Pertalite,68.5,376.3,Dalam Kota / Normal,1.81
+214.6,2400,Pertalite,48.0,180.1,Dalam Kota / Normal,24.25
+63.8,2500,Pertamax Turbo,74.9,69.3,Dalam Kota / Normal,6.32
+27.4,1800,Solar / Dex,84.5,474.2,Lancar / Tol,2.25
+332.4,1000,Pertamax,44.5,450.3,Macet / Tanjakan,36.79
+338.1,1200,Pertalite,57.2,592.3,Macet / Tanjakan,41.77
+283.9,1500,Pertalite,31.0,718.8,Macet / Tanjakan,46.81
+110.1,1000,Pertalite,36.3,118.8,Macet / Tanjakan,11.89
+38.7,2500,Solar / Dex,81.3,601.3,Dalam Kota / Normal,4.31
+241.1,1000,Pertalite,36.3,198.7,Macet / Tanjakan,26.84
+156.9,1300,Pertamax,67.3,695.1,Lancar / Tol,13.19
+47.1,1800,Pertalite,83.8,666.1,Dalam Kota / Normal,5.84
+175.8,1500,Pertamax,29.6,460.2,Lancar / Tol,17.27
+16.9,2400,Pertamax,71.1,585.6,Lancar / Tol,1.59
+318.7,2400,Pertamax Turbo,43.1,292.6,Lancar / Tol,30.84
+94.3,2400,Pertalite,106.7,408.7,Dalam Kota / Normal,14.13
+233.6,2500,Pertalite,63.5,668.0,Macet / Tanjakan,37.9
+112.5,2000,Pertalite,92.5,399.9,Dalam Kota / Normal,13.5
+184.4,2000,Solar / Dex,69.5,324.8,Lancar / Tol,13.68
+193.6,1200,Solar / Dex,23.9,425.7,Macet / Tanjakan,23.71
+68.8,1500,Pertamax,77.0,672.9,Dalam Kota / Normal,7.09
+339.5,2400,Pertamax,105.6,308.1,Dalam Kota / Normal,46.23
+272.4,2000,Pertamax,74.1,188.6,Dalam Kota / Normal,25.86
+329.1,2500,Pertalite,93.7,586.9,Lancar / Tol,41.36
+313.7,1200,Solar / Dex,99.6,671.2,Lancar / Tol,27.22
+211.3,1800,Pertamax,40.5,134.5,Macet / Tanjakan,25.86
+323.0,1200,Pertamax,39.1,237.5,Lancar / Tol,24.76
+35.5,2000,Pertamax,75.0,165.1,Dalam Kota / Normal,3.16
+72.6,1300,Pertalite,57.0,317.5,Macet / Tanjakan,8.34
+20.6,2500,Pertalite,95.6,393.3,Dalam Kota / Normal,2.85
+117.2,1300,Pertamax Turbo,101.0,614.1,Lancar / Tol,11.45
+139.1,2400,Pertalite,51.8,541.8,Lancar / Tol,15.01
+98.6,1300,Pertamax,41.3,519.5,Lancar / Tol,8.37
+290.9,2400,Pertalite,90.2,320.8,Dalam Kota / Normal,36.49
+128.1,2400,Pertamax,44.7,682.7,Dalam Kota / Normal,16.1
+101.9,2000,Pertalite,94.0,408.8,Lancar / Tol,11.06
+192.2,1300,Pertamax,58.1,784.5,Macet / Tanjakan,24.12
+53.6,2400,Pertamax Turbo,80.1,529.3,Dalam Kota / Normal,6.23
+281.8,1500,Pertalite,28.6,153.4,Lancar / Tol,26.19
+30.7,1800,Pertamax,76.1,560.4,Dalam Kota / Normal,3.26
+345.5,1200,Pertamax,60.7,300.6,Dalam Kota / Normal,27.64
+271.4,1200,Pertamax,72.8,567.9,Lancar / Tol,21.27
+73.6,2000,Solar / Dex,35.1,111.5,Lancar / Tol,6.02
+6.9,1300,Pertamax Turbo,86.3,189.4,Macet / Tanjakan,0.76
+286.3,1300,Pertalite,97.7,693.2,Dalam Kota / Normal,34.33
+248.9,2400,Pertalite,39.5,228.1,Dalam Kota / Normal,30.14
+256.5,2500,Pertalite,28.6,679.4,Dalam Kota / Normal,40.21
+271.1,1000,Pertamax,22.1,266.7,Lancar / Tol,23.57
+30.5,2400,Pertalite,77.8,535.7,Lancar / Tol,3.08
+128.7,1800,Pertamax,74.6,573.7,Dalam Kota / Normal,13.3
+45.0,1500,Pertamax,69.2,439.4,Lancar / Tol,3.56
+302.8,1200,Pertalite,40.9,285.9,Lancar / Tol,24.78
+220.0,2400,Pertamax Turbo,55.2,217.4,Macet / Tanjakan,28.34
+119.2,1000,Pertalite,73.5,84.6,Macet / Tanjakan,11.09
+26.9,1000,Pertalite,64.7,284.9,Macet / Tanjakan,2.84
+112.3,2400,Pertamax Turbo,108.9,543.3,Macet / Tanjakan,21.31
+117.2,2000,Pertamax,32.3,754.3,Lancar / Tol,13.81
+256.7,1200,Pertamax,82.6,704.7,Macet / Tanjakan,32.4
+225.0,2000,Pertamax,56.4,626.9,Lancar / Tol,21.36
+311.1,1500,Pertalite,58.5,643.5,Macet / Tanjakan,41.66
+167.9,1000,Pertamax Turbo,84.6,552.1,Macet / Tanjakan,18.74
+46.3,1000,Pertamax Turbo,82.3,252.6,Dalam Kota / Normal,3.33
+251.1,1800,Pertamax,109.2,731.3,Macet / Tanjakan,46.4
+267.5,1500,Pertalite,31.6,556.3,Dalam Kota / Normal,32.24
+198.6,1000,Pertamax,29.4,474.7,Lancar / Tol,17.39
+271.0,1500,Pertamax,85.2,142.1,Dalam Kota / Normal,23.46
+175.4,1200,Pertalite,72.1,390.8,Dalam Kota / Normal,15.72
+185.3,1300,Solar / Dex,44.7,400.7,Lancar / Tol,13.21
+152.5,1000,Pertalite,27.1,699.8,Dalam Kota / Normal,17.89
+13.8,1800,Solar / Dex,27.7,464.5,Macet / Tanjakan,1.99
+42.2,1200,Pertamax,100.5,341.5,Lancar / Tol,3.88
+15.8,2400,Pertalite,37.3,782.8,Macet / Tanjakan,3.03
+224.6,1500,Pertamax,49.1,141.9,Macet / Tanjakan,24.35
+113.5,2400,Solar / Dex,40.4,372.7,Macet / Tanjakan,15.48
+180.5,2000,Pertamax Turbo,51.9,91.1,Macet / Tanjakan,20.79
+318.1,1200,Pertamax Turbo,26.2,607.5,Dalam Kota / Normal,35.25
+91.0,2400,Pertamax,66.7,739.4,Macet / Tanjakan,14.14
+146.6,2500,Pertamax,26.1,267.2,Macet / Tanjakan,25.35
+265.7,2500,Pertamax Turbo,92.0,695.2,Lancar / Tol,30.92
+83.9,1000,Pertalite,41.0,276.2,Dalam Kota / Normal,7.26
+31.6,1500,Pertamax,68.6,734.0,Dalam Kota / Normal,3.42
+105.0,1300,Pertalite,99.2,617.9,Lancar / Tol,10.85
+60.6,1200,Solar / Dex,78.6,655.6,Dalam Kota / Normal,5.25
+325.7,1000,Solar / Dex,68.0,73.3,Dalam Kota / Normal,19.37
+283.8,1800,Pertalite,49.2,772.5,Lancar / Tol,29.8
+223.5,2000,Pertamax Turbo,50.0,597.7,Dalam Kota / Normal,24.08
+305.7,1500,Solar / Dex,80.3,285.5,Macet / Tanjakan,30.18
+282.3,1200,Pertalite,109.5,673.8,Dalam Kota / Normal,37.56
+69.4,2500,Pertamax,79.6,268.3,Lancar / Tol,6.86
+312.9,1200,Solar / Dex,70.2,705.8,Lancar / Tol,22.51
+191.1,1300,Pertalite,85.8,143.3,Dalam Kota / Normal,16.7
+283.6,2500,Pertamax,61.9,580.7,Macet / Tanjakan,42.73
+314.2,1300,Pertalite,25.4,460.1,Lancar / Tol,32.68
+114.7,1800,Solar / Dex,70.6,131.4,Dalam Kota / Normal,8.59
+43.0,2000,Solar / Dex,106.2,239.0,Lancar / Tol,4.31
+83.6,1800,Solar / Dex,35.8,69.2,Lancar / Tol,6.57
+152.4,1000,Pertamax,82.1,406.9,Macet / Tanjakan,16.18
+287.2,1000,Solar / Dex,38.1,282.9,Dalam Kota / Normal,21.37
+302.0,1800,Pertamax Turbo,68.2,502.8,Lancar / Tol,25.78
+7.4,2000,Pertalite,28.7,280.0,Dalam Kota / Normal,0.82
+181.2,1800,Pertamax Turbo,60.5,281.9,Lancar / Tol,14.14
+149.0,2000,Pertalite,88.1,610.0,Dalam Kota / Normal,18.75
+81.6,2000,Pertamax,51.3,95.6,Dalam Kota / Normal,7.81
+46.4,2400,Pertalite,79.8,728.1,Lancar / Tol,5.47
+121.5,2500,Pertalite,91.6,690.7,Lancar / Tol,15.28
+330.3,1500,Pertalite,103.4,554.2,Dalam Kota / Normal,42.23
+116.5,2000,Pertamax,41.1,499.0,Macet / Tanjakan,16.9
+184.0,1300,Pertalite,55.9,720.3,Macet / Tanjakan,24.28
+247.5,2000,Pertamax Turbo,33.7,197.1,Lancar / Tol,23.15
+130.5,2000,Pertalite,109.3,118.4,Macet / Tanjakan,21.92
+340.3,2000,Pertalite,103.4,237.2,Dalam Kota / Normal,43.29
+337.0,2400,Pertamax,68.6,648.0,Dalam Kota / Normal,39.54
+91.9,2500,Pertamax Turbo,95.8,85.7,Macet / Tanjakan,13.4
+176.6,2400,Pertalite,66.9,491.3,Macet / Tanjakan,26.8
+108.8,1000,Pertamax,76.1,796.6,Macet / Tanjakan,13.19
+103.3,2400,Solar / Dex,28.0,693.2,Dalam Kota / Normal,12.98
+17.7,1300,Pertamax,88.0,445.9,Dalam Kota / Normal,1.63
+215.3,1300,Pertalite,31.5,107.1,Macet / Tanjakan,26.43
+178.4,2400,Pertalite,94.3,675.2,Lancar / Tol,22.5
+22.8,2500,Solar / Dex,90.4,503.2,Dalam Kota / Normal,2.6
+101.1,1800,Pertalite,83.8,145.1,Dalam Kota / Normal,9.9
+318.4,1500,Solar / Dex,23.3,129.5,Dalam Kota / Normal,29.59
+87.6,2500,Pertamax,47.3,733.1,Lancar / Tol,10.16
+55.0,2400,Solar / Dex,43.7,555.2,Lancar / Tol,5.15
+173.9,2000,Pertamax Turbo,52.4,673.7,Macet / Tanjakan,24.21
+345.0,1200,Solar / Dex,27.9,710.4,Lancar / Tol,30.99
+88.5,1500,Pertamax,104.3,483.1,Dalam Kota / Normal,10.34
+236.9,1500,Pertamax Turbo,69.8,442.9,Lancar / Tol,18.43
+267.8,1300,Pertamax,47.5,378.5,Lancar / Tol,20.83
+87.0,1500,Pertamax,55.7,294.5,Lancar / Tol,6.49
+256.2,2400,Pertamax,60.2,381.6,Lancar / Tol,24.5
+131.9,2000,Solar / Dex,74.1,632.7,Macet / Tanjakan,16.28
+223.1,2000,Solar / Dex,66.4,505.4,Lancar / Tol,17.69
+223.6,1000,Pertamax Turbo,102.7,720.5,Macet / Tanjakan,31.29
+189.8,2000,Pertamax,64.7,388.1,Dalam Kota / Normal,18.79
+36.1,2500,Pertamax,109.3,509.2,Dalam Kota / Normal,5.62
+293.2,2000,Pertamax Turbo,96.6,527.2,Dalam Kota / Normal,35.06
+115.7,1300,Pertalite,38.8,497.9,Dalam Kota / Normal,12.18
+69.3,2000,Pertalite,103.8,579.9,Macet / Tanjakan,12.76
+19.1,1000,Pertamax,30.5,235.7,Lancar / Tol,1.41
+208.9,1200,Pertalite,93.6,439.1,Dalam Kota / Normal,21.39
+238.8,2400,Pertalite,54.3,137.1,Macet / Tanjakan,32.94
+10.7,1300,Pertalite,99.0,344.5,Macet / Tanjakan,1.35
+181.7,2500,Pertalite,98.1,420.9,Macet / Tanjakan,32.88
+83.1,1200,Pertalite,92.5,542.6,Dalam Kota / Normal,8.56
+227.6,1300,Solar / Dex,91.1,763.4,Macet / Tanjakan,27.81
+65.2,1800,Pertamax,47.4,504.5,Dalam Kota / Normal,6.79
+243.4,1500,Pertamax,27.3,610.3,Dalam Kota / Normal,29.42
+138.4,1800,Pertamax,56.3,434.6,Lancar / Tol,11.92
+328.2,2000,Pertalite,35.6,529.2,Dalam Kota / Normal,41.99
+52.4,1200,Solar / Dex,82.5,112.5,Lancar / Tol,3.19
+122.7,2000,Pertamax Turbo,51.1,248.2,Lancar / Tol,10.39
+44.1,1500,Pertalite,107.8,327.8,Macet / Tanjakan,6.82
+324.0,1300,Pertamax,77.7,409.6,Lancar / Tol,24.85
+307.7,1500,Solar / Dex,94.0,93.8,Lancar / Tol,21.38
+94.0,1000,Solar / Dex,31.9,163.6,Lancar / Tol,6.05
+232.7,1500,Pertamax,97.6,264.8,Macet / Tanjakan,29.98
+286.9,1000,Pertamax,103.0,778.9,Dalam Kota / Normal,32.94
+196.5,1500,Pertalite,63.8,305.2,Dalam Kota / Normal,17.76
+187.7,2400,Solar / Dex,74.6,416.7,Macet / Tanjakan,23.26
+88.4,1000,Pertalite,88.8,205.1,Macet / Tanjakan,9.55
+37.1,1200,Solar / Dex,35.7,512.0,Lancar / Tol,2.95
+314.5,2000,Pertamax,65.2,267.7,Dalam Kota / Normal,29.93
+315.6,2500,Pertamax,55.9,213.2,Macet / Tanjakan,42.67
+223.4,2000,Pertamax,33.2,442.3,Dalam Kota / Normal,26.62
+122.0,1800,Pertalite,53.1,64.1,Lancar / Tol,9.84
+125.5,2000,Pertalite,26.1,65.7,Macet / Tanjakan,19.09
+255.5,1300,Pertalite,22.3,222.1,Dalam Kota / Normal,28.53
+314.5,2400,Pertalite,32.2,87.2,Lancar / Tol,34.05
+311.0,1500,Pertamax Turbo,106.7,139.9,Dalam Kota / Normal,31.77
+274.1,1800,Pertamax,69.5,310.8,Lancar / Tol,22.47
+226.5,1300,Pertalite,106.9,653.9,Lancar / Tol,26.1
+34.0,1300,Solar / Dex,58.9,483.3,Macet / Tanjakan,3.77
+60.8,1000,Solar / Dex,48.1,439.4,Lancar / Tol,3.99
+315.0,2000,Solar / Dex,65.6,277.2,Dalam Kota / Normal,26.28
+214.2,1200,Solar / Dex,59.6,749.5,Dalam Kota / Normal,17.85
+8.2,2500,Pertalite,29.5,353.8,Lancar / Tol,0.76
+40.0,1200,Pertamax,77.7,124.4,Macet / Tanjakan,3.86
+233.9,1800,Pertamax Turbo,39.4,516.6,Lancar / Tol,22.09
+6.7,2400,Pertamax,75.8,144.2,Lancar / Tol,0.74
+60.5,1200,Pertalite,78.5,315.5,Lancar / Tol,4.59
+194.3,1500,Pertamax Turbo,33.7,435.5,Lancar / Tol,17.61
+243.7,1200,Pertalite,25.5,706.9,Lancar / Tol,27.11
+229.9,1800,Pertalite,90.3,425.2,Dalam Kota / Normal,26.53
+82.4,2500,Pertamax,61.4,579.7,Macet / Tanjakan,12.29
+250.7,1200,Pertamax,25.2,794.7,Lancar / Tol,27.56
+86.9,1500,Pertamax,109.5,157.3,Dalam Kota / Normal,9.67
+117.3,1000,Pertalite,25.2,263.3,Dalam Kota / Normal,11.91
+262.5,2400,Solar / Dex,82.6,352.0,Macet / Tanjakan,33.26
+229.1,1800,Pertalite,108.5,372.2,Dalam Kota / Normal,30.94
+298.0,1000,Pertalite,41.5,364.2,Lancar / Tol,23.39
+231.9,1000,Solar / Dex,32.8,731.6,Lancar / Tol,19.02
+201.1,1000,Solar / Dex,30.9,588.4,Dalam Kota / Normal,18.23
+37.3,1300,Solar / Dex,47.3,509.8,Macet / Tanjakan,3.91
+131.9,2400,Pertamax Turbo,29.1,288.9,Lancar / Tol,14.29
+96.5,2500,Pertamax,82.3,669.6,Dalam Kota / Normal,12.17
+89.2,2000,Pertamax,25.6,766.7,Macet / Tanjakan,16.67
+340.7,2400,Pertalite,65.8,667.7,Macet / Tanjakan,54.62
+140.6,1300,Pertamax,109.7,61.2,Macet / Tanjakan,17.97
+312.8,2000,Pertamax,93.3,530.9,Macet / Tanjakan,47.95
+222.7,2400,Pertalite,75.4,97.8,Dalam Kota / Normal,23.62
+279.2,1000,Pertamax Turbo,47.6,250.6,Dalam Kota / Normal,20.71
+178.4,1800,Pertamax,76.2,104.0,Dalam Kota / Normal,15.48
+204.0,2000,Pertalite,67.4,506.8,Lancar / Tol,19.99
+174.9,1500,Pertalite,58.3,568.1,Dalam Kota / Normal,17.73
+72.4,1500,Pertamax,31.8,144.7,Dalam Kota / Normal,6.95
+254.2,1200,Pertalite,99.8,344.0,Lancar / Tol,23.37
+101.9,2000,Solar / Dex,60.5,397.6,Macet / Tanjakan,11.74
+13.4,1800,Pertamax,37.5,333.1,Dalam Kota / Normal,1.67
+227.7,2500,Pertamax,53.1,149.6,Macet / Tanjakan,30.84
+66.1,1300,Pertamax,57.3,370.0,Lancar / Tol,4.91
+329.5,1000,Pertamax Turbo,94.5,615.9,Lancar / Tol,27.96
+334.1,1200,Pertalite,86.0,112.5,Dalam Kota / Normal,27.76
+320.6,1500,Pertamax,89.2,119.3,Lancar / Tol,25.08
+132.7,1300,Pertamax,21.0,322.5,Dalam Kota / Normal,14.56
+10.3,1300,Pertalite,57.5,756.9,Macet / Tanjakan,1.41
+325.3,1000,Solar / Dex,63.3,554.7,Lancar / Tol,20.87
+152.7,2500,Pertamax Turbo,21.7,562.2,Dalam Kota / Normal,22.89
+338.5,2500,Pertamax,43.4,327.8,Dalam Kota / Normal,39.55
+337.4,2000,Solar / Dex,88.4,499.3,Dalam Kota / Normal,33.45
+299.3,1500,Solar / Dex,32.3,67.5,Macet / Tanjakan,31.13
+106.6,2500,Pertamax Turbo,68.2,530.7,Macet / Tanjakan,15.15
+137.9,1800,Pertamax Turbo,39.4,735.8,Dalam Kota / Normal,16.12
+298.6,2500,Pertamax,21.1,513.3,Dalam Kota / Normal,45.85
+114.3,1300,Pertamax,41.7,706.5,Dalam Kota / Normal,12.0
+63.5,1000,Pertamax,107.8,595.7,Macet / Tanjakan,9.39
+197.1,1800,Pertamax Turbo,92.1,149.2,Dalam Kota / Normal,18.76
+328.0,2000,Pertalite,106.4,727.8,Dalam Kota / Normal,50.5
+245.1,1500,Solar / Dex,63.9,109.2,Macet / Tanjakan,21.79
+201.7,2000,Solar / Dex,29.9,455.1,Lancar / Tol,19.52
+38.5,1300,Pertalite,69.3,165.2,Macet / Tanjakan,4.07
+217.2,1800,Pertamax Turbo,60.9,68.7,Lancar / Tol,15.6
+346.6,1800,Pertalite,96.0,372.3,Lancar / Tol,36.05
+53.3,1800,Pertalite,28.8,278.3,Lancar / Tol,5.47
+183.8,1300,Pertamax Turbo,63.9,419.6,Macet / Tanjakan,19.63
+307.7,1300,Pertalite,33.5,487.1,Macet / Tanjakan,43.4
+260.6,2000,Pertamax Turbo,49.2,92.4,Dalam Kota / Normal,23.56
+245.5,1200,Pertamax Turbo,86.4,151.0,Dalam Kota / Normal,19.03
+247.4,2000,Pertamax,62.8,473.4,Dalam Kota / Normal,25.22
+129.0,1500,Pertalite,53.8,313.9,Macet / Tanjakan,15.56
+106.3,1000,Pertalite,55.5,599.6,Dalam Kota / Normal,9.97
+284.2,1800,Pertamax,61.4,542.7,Dalam Kota / Normal,28.53
+284.5,1200,Solar / Dex,90.7,685.7,Lancar / Tol,22.78
+304.1,1000,Pertamax,100.3,572.4,Macet / Tanjakan,39.92
+320.1,1200,Pertalite,106.0,378.1,Dalam Kota / Normal,36.26
+181.4,2500,Pertamax,90.8,558.0,Dalam Kota / Normal,23.55
+178.0,2500,Pertamax,48.4,263.8,Lancar / Tol,17.28
+280.4,2400,Pertamax Turbo,81.9,286.7,Macet / Tanjakan,38.11
+229.2,2500,Pertalite,59.4,643.8,Lancar / Tol,25.5
+247.2,2000,Pertamax Turbo,42.9,390.4,Dalam Kota / Normal,26.0
+279.5,2500,Pertamax,95.7,650.8,Macet / Tanjakan,49.81
+312.1,1300,Solar / Dex,23.5,668.6,Dalam Kota / Normal,33.37
+121.6,1800,Pertalite,101.2,694.6,Lancar / Tol,14.52
+134.6,2000,Pertamax,61.5,738.3,Dalam Kota / Normal,14.94
+37.4,1000,Solar / Dex,77.3,378.9,Macet / Tanjakan,3.42
+204.5,2400,Pertalite,79.3,296.0,Dalam Kota / Normal,23.21
+17.4,2400,Solar / Dex,100.6,490.8,Macet / Tanjakan,2.6
+165.6,2400,Pertamax,77.3,334.7,Lancar / Tol,15.82
+192.2,1000,Pertalite,75.3,504.8,Dalam Kota / Normal,17.29
+103.9,1000,Pertalite,26.0,582.1,Dalam Kota / Normal,11.85
+208.8,1000,Pertamax Turbo,66.7,569.4,Macet / Tanjakan,21.91
+15.5,1000,Pertalite,33.5,337.2,Lancar / Tol,1.33
+17.9,2400,Pertamax,86.4,183.5,Macet / Tanjakan,2.19
+288.8,2400,Pertalite,66.1,378.6,Dalam Kota / Normal,33.16
+129.3,1200,Pertamax,81.2,165.5,Dalam Kota / Normal,10.17
+48.8,2000,Pertalite,23.8,718.7,Lancar / Tol,6.67
+185.2,1800,Solar / Dex,27.6,315.9,Macet / Tanjakan,24.72
+270.6,2500,Solar / Dex,84.5,174.3,Lancar / Tol,22.63
+79.5,2500,Solar / Dex,26.5,78.8,Lancar / Tol,8.0
+219.9,1300,Pertamax Turbo,26.4,537.9,Lancar / Tol,21.28
+34.4,2400,Pertalite,21.1,531.3,Macet / Tanjakan,7.15
+22.8,1300,Pertamax Turbo,106.1,312.0,Dalam Kota / Normal,2.36
+188.3,2000,Pertalite,86.4,113.1,Macet / Tanjakan,24.92
+191.5,2000,Pertalite,51.8,363.1,Lancar / Tol,18.12
+224.9,1300,Pertalite,46.7,290.3,Dalam Kota / Normal,20.62
+255.5,2400,Pertamax,51.5,561.1,Dalam Kota / Normal,29.83
+341.7,1300,Pertamax Turbo,89.7,508.3,Macet / Tanjakan,41.81
+183.1,2500,Pertamax,79.5,329.8,Macet / Tanjakan,26.26
+116.4,1200,Pertamax,36.7,221.2,Lancar / Tol,8.83
+279.3,2500,Pertalite,35.7,791.1,Dalam Kota / Normal,42.34
+98.4,1500,Solar / Dex,28.9,396.0,Lancar / Tol,8.54
+156.4,2400,Pertamax,79.4,569.3,Dalam Kota / Normal,18.45
+32.1,2400,Pertamax,88.8,164.0,Lancar / Tol,3.18
+13.7,1800,Pertalite,43.9,419.3,Lancar / Tol,1.22
+337.1,1000,Pertamax Turbo,21.9,80.4,Dalam Kota / Normal,29.63
+293.4,1500,Pertamax,27.4,434.0,Dalam Kota / Normal,33.37
+245.1,2000,Pertalite,107.1,773.4,Lancar / Tol,34.29
+146.1,2400,Pertalite,46.6,344.3,Dalam Kota / Normal,17.51
+64.8,1300,Pertamax,89.2,88.9,Dalam Kota / Normal,5.43
+59.0,1500,Pertamax,76.2,82.9,Lancar / Tol,4.18
+91.3,1800,Pertalite,54.4,347.1,Macet / Tanjakan,12.08
+194.5,2000,Solar / Dex,38.5,178.4,Lancar / Tol,15.5
+251.5,1000,Pertalite,30.9,77.3,Dalam Kota / Normal,21.95
+232.8,1000,Pertamax,75.4,619.6,Dalam Kota / Normal,20.39
+101.6,1800,Solar / Dex,89.7,399.3,Lancar / Tol,8.3
+334.4,1800,Pertamax,78.0,274.0,Lancar / Tol,27.72
+259.6,1300,Pertamax,67.7,726.1,Dalam Kota / Normal,25.0
+196.3,2400,Pertamax,23.8,145.9,Macet / Tanjakan,32.73
+216.0,1000,Pertalite,107.2,767.4,Dalam Kota / Normal,27.61
+149.8,2000,Solar / Dex,91.9,292.3,Dalam Kota / Normal,14.52
+90.5,1500,Pertamax,46.4,717.4,Dalam Kota / Normal,9.76
+127.8,2000,Solar / Dex,108.2,506.2,Lancar / Tol,13.76
+266.5,1200,Pertalite,74.2,671.8,Dalam Kota / Normal,26.38
+10.0,1200,Pertalite,72.4,788.2,Macet / Tanjakan,1.18
+45.0,1800,Pertalite,87.3,273.4,Lancar / Tol,4.33
+20.9,1300,Pertamax,93.1,771.2,Lancar / Tol,2.18
+19.1,1200,Pertamax,79.1,348.2,Lancar / Tol,1.63
+300.1,1000,Solar / Dex,31.5,345.3,Dalam Kota / Normal,24.16
+247.8,2000,Pertamax,50.4,311.9,Macet / Tanjakan,31.89
+168.6,2000,Solar / Dex,103.5,460.6,Lancar / Tol,16.55
+38.8,1800,Pertalite,40.2,174.1,Dalam Kota / Normal,3.97
+174.6,2400,Solar / Dex,53.5,469.7,Lancar / Tol,15.42
+168.3,2400,Pertamax Turbo,58.9,460.9,Macet / Tanjakan,23.16
+64.8,1500,Pertamax Turbo,59.5,623.8,Lancar / Tol,5.48
+154.7,1800,Pertamax Turbo,75.2,676.9,Dalam Kota / Normal,16.01
+142.5,2500,Pertamax Turbo,104.9,385.9,Dalam Kota / Normal,19.61
+217.5,1500,Pertamax,41.7,283.7,Dalam Kota / Normal,20.19
+224.1,2500,Pertalite,30.9,251.9,Dalam Kota / Normal,30.39
+20.6,2400,Pertalite,37.8,204.0,Lancar / Tol,1.77
+134.2,1800,Solar / Dex,99.8,102.7,Dalam Kota / Normal,12.23
+220.9,2500,Pertamax,78.1,313.4,Lancar / Tol,21.33
+178.6,1800,Pertamax Turbo,45.7,260.0,Lancar / Tol,14.95
+300.5,1800,Pertamax,93.4,775.1,Dalam Kota / Normal,37.41
+232.2,2400,Pertalite,97.5,472.7,Lancar / Tol,28.71
+61.2,1500,Pertalite,96.2,317.0,Lancar / Tol,6.04
+29.3,1500,Pertamax,102.7,489.5,Dalam Kota / Normal,3.25
+226.6,1800,Pertamax,42.7,163.0,Macet / Tanjakan,27.94
+14.1,1200,Pertalite,88.0,388.6,Dalam Kota / Normal,1.49
+207.1,1300,Pertamax,61.4,523.4,Lancar / Tol,16.25
+329.4,2400,Pertalite,95.8,421.8,Lancar / Tol,39.52
+203.5,1300,Pertamax,85.6,357.3,Macet / Tanjakan,23.25
+138.9,1300,Pertalite,89.9,795.4,Lancar / Tol,14.07
+226.9,1500,Pertamax Turbo,79.1,711.4,Lancar / Tol,19.91
+163.1,1500,Pertalite,36.0,521.3,Dalam Kota / Normal,18.54
+193.2,1200,Pertamax,69.1,481.3,Dalam Kota / Normal,16.43
+329.8,1300,Pertalite,108.6,519.3,Dalam Kota / Normal,42.03
+138.2,1300,Pertalite,104.4,209.0,Lancar / Tol,12.93
+336.6,1800,Pertamax,23.9,352.4,Lancar / Tol,36.37
+317.3,1500,Pertamax,34.8,89.2,Macet / Tanjakan,37.12
+72.5,1300,Pertamax,31.9,411.9,Lancar / Tol,6.25
+28.9,2000,Pertalite,85.3,461.8,Dalam Kota / Normal,3.4
+39.8,1200,Pertamax,93.6,228.5,Dalam Kota / Normal,3.23
+11.3,2500,Solar / Dex,39.2,773.4,Dalam Kota / Normal,1.36
+37.6,2000,Pertamax Turbo,65.5,733.0,Lancar / Tol,3.36
+240.6,2000,Pertalite,95.7,594.4,Lancar / Tol,28.31
+29.6,2500,Pertamax,86.0,454.7,Dalam Kota / Normal,3.73
+115.0,2400,Pertalite,68.8,703.8,Macet / Tanjakan,18.63
+296.5,2400,Pertalite,73.1,156.7,Macet / Tanjakan,41.04
+13.0,1200,Solar / Dex,65.8,645.0,Lancar / Tol,0.79
+286.0,2000,Pertalite,46.8,152.4,Lancar / Tol,25.99
+102.2,1300,Pertamax,70.9,647.7,Macet / Tanjakan,12.32
+45.8,1500,Pertamax,82.0,264.1,Dalam Kota / Normal,4.12
+245.4,1200,Pertamax Turbo,98.6,709.0,Macet / Tanjakan,34.37
+222.0,1800,Pertamax,77.3,758.6,Lancar / Tol,21.75
+307.7,2500,Pertalite,88.5,170.1,Dalam Kota / Normal,36.96
+258.6,2000,Pertalite,34.4,402.4,Dalam Kota / Normal,31.84
+282.2,1200,Pertamax,61.5,785.9,Dalam Kota / Normal,26.99
+102.3,1000,Pertalite,20.8,417.7,Dalam Kota / Normal,11.61
+66.2,1000,Pertamax,42.2,699.0,Lancar / Tol,5.67
+264.0,2400,Pertalite,85.4,495.7,Dalam Kota / Normal,33.49
+283.4,2500,Pertalite,109.3,337.7,Lancar / Tol,39.23
+346.7,1500,Pertamax,28.9,271.5,Dalam Kota / Normal,36.56
+147.4,1300,Pertalite,56.1,210.4,Macet / Tanjakan,16.05
+133.3,1500,Pertamax,92.0,623.7,Dalam Kota / Normal,14.61
+272.9,1500,Pertamax,38.4,346.0,Macet / Tanjakan,34.39
+122.6,1500,Pertamax Turbo,70.0,438.3,Lancar / Tol,9.37
+326.1,2500,Pertalite,86.0,424.3,Dalam Kota / Normal,41.65
+301.2,1500,Pertalite,75.4,487.2,Macet / Tanjakan,38.52
+153.0,1800,Pertalite,36.9,700.5,Lancar / Tol,17.1
+264.1,2500,Pertamax,52.0,785.7,Lancar / Tol,29.67
+265.3,1800,Pertamax Turbo,90.5,361.6,Dalam Kota / Normal,27.07
+40.6,2500,Pertalite,69.9,672.4,Lancar / Tol,4.28
+316.4,2400,Solar / Dex,20.5,625.8,Dalam Kota / Normal,43.54
+179.3,1200,Pertalite,88.5,484.4,Macet / Tanjakan,22.9
+290.1,1000,Pertamax,23.2,767.5,Dalam Kota / Normal,35.0
+115.4,1500,Pertamax Turbo,87.1,208.4,Lancar / Tol,8.94
+314.0,2400,Solar / Dex,38.2,140.9,Dalam Kota / Normal,30.76
+139.3,1200,Pertamax Turbo,106.2,691.9,Dalam Kota / Normal,16.42
+8.7,1000,Pertamax Turbo,53.1,385.0,Lancar / Tol,0.36
+317.4,2000,Pertalite,49.4,686.8,Dalam Kota / Normal,38.74
+36.5,1300,Pertamax Turbo,33.4,720.9,Dalam Kota / Normal,3.93
+115.2,1800,Pertalite,47.5,106.2,Dalam Kota / Normal,11.04
+332.8,2000,Solar / Dex,98.9,713.8,Lancar / Tol,34.44
+333.0,2500,Pertamax,109.7,391.8,Dalam Kota / Normal,49.75
+202.8,1000,Pertamax Turbo,53.1,437.7,Lancar / Tol,13.95
+223.0,2000,Pertamax,60.4,523.7,Lancar / Tol,20.42
+159.7,1300,Pertamax,85.0,745.5,Macet / Tanjakan,21.35
+106.2,2400,Pertamax,99.8,74.1,Dalam Kota / Normal,12.37
+118.4,1000,Pertamax Turbo,73.4,412.9,Lancar / Tol,7.65
+237.0,2000,Pertalite,55.2,568.9,Lancar / Tol,23.73
+264.6,1800,Pertalite,57.1,594.8,Lancar / Tol,25.65
+278.1,1800,Pertalite,82.6,572.5,Lancar / Tol,28.03
+277.4,1200,Pertalite,20.3,159.5,Lancar / Tol,26.25
+36.5,2000,Solar / Dex,75.8,281.6,Lancar / Tol,2.69
+175.6,1500,Pertalite,52.0,325.4,Dalam Kota / Normal,16.83
+24.9,2000,Solar / Dex,91.5,655.3,Dalam Kota / Normal,2.39
+194.6,2400,Pertalite,28.4,266.3,Dalam Kota / Normal,26.59
+157.3,1000,Pertalite,72.9,215.9,Dalam Kota / Normal,12.24
+311.3,1000,Pertamax Turbo,63.3,768.5,Lancar / Tol,24.26
+126.1,2400,Pertamax,77.8,66.6,Macet / Tanjakan,16.06
+45.4,2000,Pertamax,25.8,798.4,Macet / Tanjakan,8.42
+54.3,2400,Pertamax,72.2,560.8,Macet / Tanjakan,7.62
+267.7,1300,Pertamax Turbo,70.5,673.1,Macet / Tanjakan,31.37
+218.3,2500,Pertalite,70.5,278.0,Macet / Tanjakan,31.82
+39.9,2400,Solar / Dex,74.3,70.6,Dalam Kota / Normal,3.31
+34.0,1800,Solar / Dex,80.9,606.0,Lancar / Tol,2.82
+246.8,2400,Pertamax,92.4,677.3,Dalam Kota / Normal,33.09
+30.1,1000,Pertalite,44.3,608.0,Dalam Kota / Normal,2.9
+288.5,1800,Pertamax,94.3,165.7,Dalam Kota / Normal,29.23
+248.7,1000,Pertalite,64.8,617.5,Dalam Kota / Normal,22.55
+33.1,1200,Pertalite,26.9,629.0,Lancar / Tol,3.5
+34.3,1500,Pertalite,25.3,547.3,Dalam Kota / Normal,4.5
+345.4,1000,Pertamax,50.1,626.9,Macet / Tanjakan,39.69
+134.1,1800,Solar / Dex,90.6,686.0,Dalam Kota / Normal,13.75
+132.9,1200,Pertamax Turbo,83.7,514.1,Dalam Kota / Normal,11.9
+285.4,1000,Pertamax Turbo,91.0,125.6,Lancar / Tol,19.01
+331.8,1300,Pertamax,66.6,420.8,Dalam Kota / Normal,28.13
+345.2,2400,Pertalite,59.6,117.5,Macet / Tanjakan,46.8
+264.9,1500,Pertamax,33.3,361.6,Dalam Kota / Normal,27.46
+134.8,1000,Solar / Dex,49.5,361.3,Macet / Tanjakan,12.25
+33.8,1200,Pertalite,59.1,108.8,Dalam Kota / Normal,2.81
+273.1,1300,Solar / Dex,28.0,318.1,Dalam Kota / Normal,24.31
+197.6,2000,Pertamax,39.9,142.1,Lancar / Tol,17.54
+151.4,1200,Pertamax,73.8,658.1,Dalam Kota / Normal,14.02
+317.7,2400,Pertamax Turbo,86.2,761.3,Dalam Kota / Normal,40.05
+43.4,1200,Pertamax,109.9,113.5,Dalam Kota / Normal,4.58
+175.0,1300,Solar / Dex,104.0,766.8,Dalam Kota / Normal,18.9
+8.9,1200,Solar / Dex,77.8,446.7,Macet / Tanjakan,0.78
+166.7,1300,Pertamax,57.9,281.7,Lancar / Tol,12.01
+24.4,1000,Pertalite,77.3,116.9,Macet / Tanjakan,2.17
+46.0,2500,Pertamax,90.7,430.5,Lancar / Tol,5.0
+45.5,1300,Solar / Dex,30.7,647.9,Dalam Kota / Normal,4.56
+229.0,1300,Pertalite,56.9,583.2,Lancar / Tol,19.69
+262.4,1500,Pertamax,95.6,97.2,Lancar / Tol,21.29
+206.3,1300,Pertamax,54.5,113.9,Dalam Kota / Normal,15.75
+336.9,1300,Pertamax Turbo,71.5,358.1,Lancar / Tol,23.96
+134.3,2000,Pertalite,72.9,278.5,Dalam Kota / Normal,13.86
+103.6,2500,Pertamax Turbo,36.6,232.0,Macet / Tanjakan,15.7
+304.7,1000,Solar / Dex,52.6,267.9,Lancar / Tol,17.89
+82.1,2400,Pertalite,50.1,654.6,Macet / Tanjakan,13.62
+337.3,1500,Pertalite,22.4,747.6,Dalam Kota / Normal,48.11
+9.2,2000,Solar / Dex,22.2,359.8,Dalam Kota / Normal,0.87
+339.6,1800,Pertalite,94.9,730.5,Lancar / Tol,39.62
+19.9,2500,Solar / Dex,44.6,297.9,Lancar / Tol,1.8
+312.4,1000,Pertamax,66.6,412.6,Lancar / Tol,21.97
+187.1,1000,Pertalite,46.9,227.3,Lancar / Tol,13.35
+347.6,1800,Solar / Dex,104.7,534.0,Lancar / Tol,34.75
+30.5,2400,Pertamax,43.3,784.4,Dalam Kota / Normal,4.14
+196.1,1300,Pertamax,58.7,506.6,Macet / Tanjakan,22.48
+339.4,2000,Pertamax,98.5,324.8,Macet / Tanjakan,50.87
+185.5,1200,Pertamax,95.8,539.4,Dalam Kota / Normal,18.98
+222.1,1500,Pertalite,36.7,151.0,Lancar / Tol,19.36
+245.0,1200,Pertamax,92.2,717.6,Lancar / Tol,22.89
+161.8,1800,Solar / Dex,61.2,432.3,Lancar / Tol,11.81
+221.5,1000,Pertalite,63.5,392.5,Lancar / Tol,16.05
+206.6,2400,Pertamax,32.0,493.5,Dalam Kota / Normal,27.55
+315.9,1000,Pertalite,27.3,522.3,Dalam Kota / Normal,34.89
+20.7,1500,Pertamax Turbo,85.5,113.1,Dalam Kota / Normal,1.71
+101.9,1000,Pertalite,64.7,565.1,Dalam Kota / Normal,9.29
+332.9,1000,Solar / Dex,59.3,239.0,Macet / Tanjakan,27.16
+312.1,1500,Pertamax,85.7,588.3,Macet / Tanjakan,41.17
+162.2,2000,Pertalite,88.9,668.7,Lancar / Tol,17.95
+218.9,2000,Pertalite,34.3,654.9,Macet / Tanjakan,37.89
+100.7,1500,Pertalite,74.9,468.9,Macet / Tanjakan,12.74
+69.9,2400,Pertamax,32.2,444.9,Lancar / Tol,8.14
+165.0,1800,Pertalite,87.6,165.7,Dalam Kota / Normal,16.65
+126.9,2500,Pertamax Turbo,79.1,633.8,Dalam Kota / Normal,15.29
+206.4,1000,Pertamax,106.1,260.8,Macet / Tanjakan,25.6
+31.8,2400,Pertalite,26.2,427.6,Macet / Tanjakan,6.1
+341.2,1000,Pertamax,25.1,270.4,Lancar / Tol,28.63
+345.2,2500,Pertamax Turbo,45.4,159.0,Dalam Kota / Normal,36.71
+245.9,1800,Pertalite,43.6,525.9,Dalam Kota / Normal,28.13
+190.0,2000,Pertalite,42.2,100.2,Dalam Kota / Normal,19.93
+111.8,2400,Pertalite,101.6,614.0,Lancar / Tol,15.25
+285.8,1300,Pertamax Turbo,42.5,295.0,Macet / Tanjakan,31.65
+241.2,1300,Pertamax,44.5,60.1,Dalam Kota / Normal,18.94
+61.1,2500,Pertamax,88.3,438.2,Macet / Tanjakan,9.66
+319.3,1300,Pertamax Turbo,60.5,94.7,Macet / Tanjakan,29.46
+288.8,2000,Pertamax Turbo,89.9,264.4,Dalam Kota / Normal,29.74
+332.7,2500,Pertamax,25.9,583.2,Dalam Kota / Normal,49.62
+255.4,2000,Solar / Dex,63.9,106.4,Dalam Kota / Normal,19.85
+216.6,1800,Pertalite,23.0,681.1,Lancar / Tol,27.87
+149.3,1000,Pertalite,25.6,62.8,Dalam Kota / Normal,13.57
+326.8,1800,Pertalite,101.6,242.6,Lancar / Tol,34.18
+303.8,1800,Pertalite,32.5,608.3,Dalam Kota / Normal,39.25
+20.6,2000,Pertamax,67.9,294.0,Lancar / Tol,1.81
+14.1,2500,Solar / Dex,57.0,135.4,Lancar / Tol,1.16
+134.9,2500,Pertalite,51.3,326.6,Lancar / Tol,14.06
+284.6,1300,Pertalite,101.0,260.1,Lancar / Tol,26.2
+345.6,1200,Pertamax,22.0,683.6,Dalam Kota / Normal,42.75
+56.9,1000,Solar / Dex,79.7,291.9,Dalam Kota / Normal,4.13
+210.0,2000,Pertalite,106.7,643.8,Dalam Kota / Normal,31.6
+136.4,1300,Pertamax,70.4,720.0,Lancar / Tol,11.47
+339.6,2400,Pertalite,104.3,381.0,Lancar / Tol,43.79
+295.5,1200,Pertalite,24.7,733.4,Lancar / Tol,33.55
+294.2,1200,Solar / Dex,57.7,339.2,Lancar / Tol,18.48
+166.7,2000,Solar / Dex,43.4,773.4,Macet / Tanjakan,22.93
+148.1,1500,Pertalite,85.8,126.1,Lancar / Tol,11.64
+99.3,1000,Solar / Dex,108.3,568.4,Dalam Kota / Normal,10.01
+24.4,1200,Pertamax,43.1,425.4,Lancar / Tol,1.96
+303.3,2000,Solar / Dex,78.9,346.9,Lancar / Tol,23.68
+285.5,2000,Pertamax,37.8,528.2,Dalam Kota / Normal,33.72
+349.9,1300,Pertamax,70.9,580.9,Dalam Kota / Normal,32.07
+348.8,2400,Pertamax,61.8,63.2,Lancar / Tol,29.57
+196.6,1500,Pertamax,107.5,183.5,Lancar / Tol,19.0
+270.3,1000,Pertalite,74.8,587.7,Dalam Kota / Normal,24.81
+330.9,2500,Pertalite,51.5,553.1,Lancar / Tol,37.04
+298.1,1800,Pertalite,30.3,774.9,Lancar / Tol,36.87
+90.3,2400,Pertamax Turbo,33.6,623.2,Macet / Tanjakan,15.15
+160.4,2400,Pertalite,40.3,763.6,Dalam Kota / Normal,22.9
+49.6,1300,Pertamax,42.6,579.9,Dalam Kota / Normal,4.89
+334.1,2500,Solar / Dex,96.6,280.6,Dalam Kota / Normal,36.92
+214.1,1200,Pertalite,70.5,138.0,Dalam Kota / Normal,16.58
+83.9,1200,Pertamax,67.1,638.5,Dalam Kota / Normal,7.62
+236.7,1300,Pertamax,30.3,536.7,Dalam Kota / Normal,25.72
+218.3,2000,Solar / Dex,97.4,95.7,Dalam Kota / Normal,20.44
+128.6,1200,Pertalite,85.1,326.4,Lancar / Tol,10.43
+44.2,1500,Pertamax,26.1,768.0,Dalam Kota / Normal,5.62
+236.7,1000,Pertamax Turbo,83.7,430.3,Dalam Kota / Normal,19.3
+184.5,2400,Solar / Dex,68.9,380.2,Macet / Tanjakan,22.35
+271.4,2400,Pertamax,27.4,398.7,Dalam Kota / Normal,36.77
+184.5,1500,Pertamax,61.2,214.6,Dalam Kota / Normal,15.47
+299.0,2500,Pertamax,63.6,332.8,Lancar / Tol,28.45
+195.4,1200,Solar / Dex,34.9,333.7,Dalam Kota / Normal,15.61
+198.5,2400,Pertamax,105.1,98.7,Lancar / Tol,22.07
+307.4,1800,Pertalite,96.5,628.0,Lancar / Tol,34.84
+144.2,2500,Solar / Dex,80.2,368.2,Lancar / Tol,12.44
+51.2,1000,Pertamax,61.6,668.4,Dalam Kota / Normal,4.31
+14.9,1000,Pertamax,57.1,689.3,Lancar / Tol,1.19
+265.5,2400,Pertalite,78.6,216.9,Dalam Kota / Normal,29.98
+219.0,1300,Pertamax,69.1,546.4,Macet / Tanjakan,25.34
+247.9,2500,Pertamax,25.6,409.5,Lancar / Tol,30.86
+78.5,2400,Pertamax,66.1,711.3,Dalam Kota / Normal,9.41
+52.0,1300,Pertalite,92.6,219.6,Dalam Kota / Normal,4.88
+10.0,2400,Pertamax,61.3,561.6,Lancar / Tol,0.9
+126.0,1800,Solar / Dex,24.7,509.7,Macet / Tanjakan,17.98
+208.5,2500,Pertalite,90.8,278.5,Lancar / Tol,22.96
+140.3,2000,Solar / Dex,38.1,161.1,Dalam Kota / Normal,12.7
+155.9,1000,Pertamax,43.3,542.2,Dalam Kota / Normal,14.13
+316.9,2400,Solar / Dex,34.8,606.6,Dalam Kota / Normal,37.31
+125.1,1800,Pertamax Turbo,49.7,293.6,Dalam Kota / Normal,11.56
+182.3,1300,Pertamax,88.1,537.2,Lancar / Tol,15.62
+275.4,1300,Pertamax Turbo,66.7,352.4,Lancar / Tol,19.68
+141.8,1000,Solar / Dex,38.4,587.8,Dalam Kota / Normal,11.7
+219.6,1500,Pertamax,99.0,207.4,Dalam Kota / Normal,22.06
+302.5,2400,Pertalite,99.2,718.8,Macet / Tanjakan,59.21
+332.6,2500,Pertamax,98.4,272.7,Macet / Tanjakan,54.21
+55.7,1200,Pertamax Turbo,41.5,332.2,Macet / Tanjakan,5.9
+324.7,1300,Pertamax Turbo,60.6,103.0,Dalam Kota / Normal,23.57
+174.8,2500,Pertamax Turbo,108.6,142.5,Lancar / Tol,20.52
+94.1,2500,Pertamax,89.5,441.7,Macet / Tanjakan,15.02
+163.4,2000,Pertamax Turbo,22.4,258.0,Dalam Kota / Normal,20.12
+343.1,2500,Pertalite,25.9,678.3,Lancar / Tol,49.15
+175.0,2500,Pertamax,61.8,70.9,Macet / Tanjakan,22.14
+118.4,2000,Pertalite,101.8,340.5,Macet / Tanjakan,19.54
+223.5,1300,Pertalite,68.5,309.6,Dalam Kota / Normal,19.36
+87.9,2500,Pertamax,64.8,74.3,Lancar / Tol,7.9
+31.2,1500,Pertamax,29.5,152.0,Dalam Kota / Normal,2.91
+49.5,1500,Pertamax,79.1,366.1,Macet / Tanjakan,5.92
+49.2,1800,Pertamax,94.0,424.7,Macet / Tanjakan,7.13
+57.4,2000,Pertamax,54.2,359.2,Lancar / Tol,5.36
+52.9,1800,Pertalite,89.8,452.9,Lancar / Tol,5.29
+226.1,2000,Pertamax,106.8,500.4,Macet / Tanjakan,39.41
+67.7,2400,Pertalite,38.3,67.3,Dalam Kota / Normal,8.22
+124.3,2400,Pertalite,67.1,403.4,Dalam Kota / Normal,14.25
+314.4,2500,Pertamax,45.8,773.0,Macet / Tanjakan,52.66
+168.5,1200,Pertamax,91.4,444.1,Lancar / Tol,13.79
+235.3,2400,Pertamax,72.0,561.4,Dalam Kota / Normal,27.15
+64.5,1200,Pertamax,77.1,290.8,Lancar / Tol,4.33
+71.3,2400,Pertamax,91.8,632.8,Dalam Kota / Normal,9.31
+19.1,1000,Solar / Dex,55.6,632.0,Macet / Tanjakan,1.95
